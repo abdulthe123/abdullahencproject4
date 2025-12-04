@@ -1,0 +1,534 @@
+<html lang="en" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Abdullah Sohail</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+      body {
+      font-family: 'Inter', sans-serif;
+      background-color: #08090A;
+      background-image:
+      linear-gradient(to right, rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      background-attachment: fixed;
+      }
+      ::-webkit-scrollbar {
+      width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+      background: #08090A;
+      }
+      ::-webkit-scrollbar-thumb {
+      background: #333;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+      background: #555;
+      }
+      .glass-panel {
+      background: rgba(8, 9, 10, 0.6);
+      backdrop-filter: blur(12px);
+      }
+      @keyframes infinite-scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}.animate-infinite-scroll{animation:infinite-scroll 40s linear infinite}
+    </style>
+  </head>
+  <body class="antialiased selection:bg-zinc-800 selection:text-zinc-100 flex flex-col min-h-screen text-zinc-400">
+    <div class="max-w-[1400px] mx-auto w-full border-x relative bg-[#08090A]/40 min-h-screen flex flex-col border-white/10">
+      <!-- Header / Navigation -->
+      <header class="sticky top-0 z-50 border-b glass-panel border-white/10">
+        <div class="grid grid-cols-1 md:grid-cols-12 h-16 divide-y md:divide-y-0 md:divide-x divide-white/10">
+          <!-- Logo -->
+          <div class="col-span-1 md:col-span-3 flex items-center px-6 justify-between md:justify-start">
+            <a href="index.html" class="font-medium tracking-widest text-sm uppercase hover:opacity-70 transition-opacity text-neutral-100">
+              Abdullah Sohail
+            </a>
+            <!-- Mobile Menu Trigger -->
+            <button class="md:hidden text-neutral-100">
+              <i data-lucide="menu" class="w-5 h-5" style="stroke-width: 1.5;"></i>
+            </button>
+          </div>
+
+          <!-- Nav Links -->
+          <nav class="col-span-1 md:col-span-6 flex items-center px-6 space-x-8 hidden md:flex">
+            <a href="index.html#home" class="text-xs font-medium uppercase tracking-widest transition-colors hover:text-neutral-100">
+              Home
+            </a>
+            <a href="projects.html" class="text-xs font-medium uppercase tracking-widest transition-colors hover:text-neutral-100 text-neutral-100">
+              Projects
+            </a>
+            <a href="index.html#about" class="text-xs font-medium uppercase tracking-widest transition-colors hover:text-neutral-100">
+              About
+            </a>
+            <a href="index.html#work" class="text-xs font-medium uppercase tracking-widest transition-colors hover:text-neutral-100">
+              Work
+            </a>
+          </nav>
+
+          <!-- Contact Email Header -->
+          <div class="col-span-1 md:col-span-3 flex items-center px-6 justify-end hidden md:flex">
+            <a href="mailto:abdullah.msohail@gmail.com" class="text-xs font-mono text-neutral-500 transition-colors flex items-center gap-2 hover:text-neutral-300">
+              <div class="w-2 h-2 bg-blue-500 rounded-full animate-pulse"></div>
+              abdullah.msohail@gmail.com
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Content Grid -->
+      <main class="flex-grow">
+        <!-- Projects Section -->
+        <section class="p-8 md:p-16">
+          <div class="mb-12">
+            <h2 class="text-3xl md:text-4xl tracking-tight mb-4 text-neutral-100 font-semibold">
+              Featured Projects
+            </h2>
+            <p class="text-base text-neutral-500 font-light">
+              A collection of my recent work and key deliverables
+            </p>
+          </div>
+
+          <div class="space-y-6">
+            <!-- Project 1 - Instructions -->
+            <div class="group border border-white/10 hover:border-white/20 transition-all duration-300 bg-black/20 hover:bg-white/[0.02] overflow-hidden">
+              <div class="p-8 md:p-10">
+                <div class="flex items-start justify-between mb-6">
+                  <div class="flex items-center gap-4">
+                    <div class="p-3 border rounded-sm border-white/10 bg-black">
+                      <i data-lucide="wrench" class="w-6 h-6 text-blue-400" style="stroke-width: 1.5;"></i>
+                    </div>
+                    <div>
+                      <h3 class="text-xl md:text-2xl font-medium tracking-tight text-neutral-100 mb-1">
+                        How to Replace Brake Pads and Rotors
+                      </h3>
+                      <p class="text-sm text-neutral-500">
+                        A Practical Step-by-Step Workshop Guide
+                      </p>
+                    </div>
+                  </div>
+                  <i data-lucide="arrow-up-right" class="w-5 h-5 text-neutral-600 group-hover:text-neutral-300 transition-colors opacity-0 group-hover:opacity-100" style="stroke-width: 1.5;"></i>
+                </div>
+                
+                <div class="space-y-6 text-sm text-neutral-400 leading-relaxed">
+                  <!-- Introduction -->
+                  <div class="p-4 border-l-2 border-blue-500/30 bg-blue-500/5 rounded">
+                    <p class="text-neutral-300 leading-relaxed">
+                      This guide was created as part of a technical writing assignment focused on developing clear, user-centered instructions for a specific process. The assignment required identifying a focused process, organizing steps sequentially, incorporating safety warnings and tool explanations, and designing the document with attention to readability and user experience. This brake pad and rotor replacement guide demonstrates these principles by providing comprehensive, step-by-step instructions that empower readers to safely complete automotive maintenance themselves.
+                    </p>
+                  </div>
+
+                  <!-- Overview -->
+                  <div>
+                    <h4 class="text-base font-medium text-neutral-200 mb-2">Overview</h4>
+                    <p class="mb-2">
+                      Changing your brake pads and rotors is one of those jobs that might sound intimidating at first, but it's totally doable if you take your time and follow the steps. Doing it yourself saves a lot of money and helps you understand how your car stops — something every driver should know.
+                    </p>
+                    <p>
+                      These instructions are written for beginners or anyone who's done a bit of light maintenance before. You'll just need some basic tools and a safe place to work. The whole process usually takes about one to two hours per axle, depending on how rusty things are.
+                    </p>
+                  </div>
+
+                  <!-- Tools, Parts, and Materials -->
+                  <div>
+                    <h4 class="text-base font-medium text-neutral-200 mb-3">Tools, Parts, and Materials</h4>
+                    <div class="space-y-3">
+                      <div>
+                        <p class="text-neutral-300 font-medium mb-1">Parts</p>
+                        <ul class="list-disc list-inside space-y-1 text-neutral-500 ml-2">
+                          <li>New brake pads (make sure they fit your exact car)</li>
+                          <li>New rotors (also vehicle-specific)</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <p class="text-neutral-300 font-medium mb-1">Tools</p>
+                        <ul class="list-disc list-inside space-y-1 text-neutral-500 ml-2">
+                          <li>Lug wrench</li>
+                          <li>Car jack and jack stands</li>
+                          <li>Socket wrench set (a breaker bar helps with tight bolts)</li>
+                          <li>Torque wrench</li>
+                          <li>C-clamp or brake caliper tool</li>
+                          <li>Flat-head screwdriver or small pry bar</li>
+                          <li>Rubber mallet or hammer</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <p class="text-neutral-300 font-medium mb-1">Materials</p>
+                        <ul class="list-disc list-inside space-y-1 text-neutral-500 ml-2">
+                          <li>Brake cleaner spray</li>
+                          <li>Shop towels or paper towels</li>
+                          <li>Brake grease (for slide pins and pad backs)</li>
+                          <li>Anti-seize compound (optional)</li>
+                          <li>Safety glasses and gloves</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Safety Notes -->
+                  <div>
+                    <h4 class="text-base font-medium text-neutral-200 mb-3">Safety Notes</h4>
+                    <ul class="space-y-2 text-neutral-500">
+                      <li class="flex items-start gap-2">
+                        <span class="text-yellow-400 mt-0.5">⚠</span>
+                        <span>Don't ever work under a car that's only supported by a jack. Always use jack stands on a solid, flat surface.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-yellow-400 mt-0.5">⚠</span>
+                        <span>Brake dust is nasty stuff. Never blow it off with compressed air — use brake cleaner instead.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-yellow-400 mt-0.5">⚠</span>
+                        <span>Torque your bolts. Guessing tightness is how parts come loose. Use a torque wrench and follow your car's specs.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-yellow-400 mt-0.5">⚠</span>
+                        <span>Keep things clean. Grease or oil on your rotors or pads will ruin braking performance.</span>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <!-- Quick Start Guide -->
+                  <div>
+                    <h4 class="text-base font-medium text-neutral-200 mb-3">Quick Start Guide</h4>
+                    <ol class="list-decimal list-inside space-y-1 text-neutral-500 ml-2">
+                      <li>Jack up and secure the car.</li>
+                      <li>Pull the wheel off.</li>
+                      <li>Remove the caliper and bracket.</li>
+                      <li>Take off the old rotor.</li>
+                      <li>Clean and install the new rotor.</li>
+                      <li>Compress the caliper piston.</li>
+                      <li>Drop in the new pads.</li>
+                      <li>Reassemble everything.</li>
+                      <li>Put the wheel back on and test the brakes.</li>
+                    </ol>
+                  </div>
+
+                  <!-- Glossary -->
+                  <div>
+                    <h4 class="text-base font-medium text-neutral-200 mb-3">Glossary</h4>
+                    <dl class="space-y-2 text-neutral-500">
+                      <dt class="font-medium text-neutral-300">Caliper:</dt>
+                      <dd class="ml-4">The part that squeezes the pads against the rotor to make the car stop.</dd>
+                      <dt class="font-medium text-neutral-300">Rotor:</dt>
+                      <dd class="ml-4">The big metal disc that spins with the wheel and gets clamped by the pads.</dd>
+                      <dt class="font-medium text-neutral-300">Slide pins:</dt>
+                      <dd class="ml-4">Metal pins that let the caliper move back and forth smoothly.</dd>
+                      <dt class="font-medium text-neutral-300">Torque wrench:</dt>
+                      <dd class="ml-4">A wrench that measures how tight you're making a bolt.</dd>
+                    </dl>
+                  </div>
+
+                  <!-- Step-by-Step Instructions -->
+                  <div>
+                    <h4 class="text-base font-medium text-neutral-200 mb-3">Step-by-Step Instructions</h4>
+                    <div class="space-y-4">
+                      <div>
+                        <h5 class="text-sm font-medium text-neutral-300 mb-1">Step 1: Get the Car Ready</h5>
+                        <ul class="list-disc list-inside space-y-1 text-neutral-500 ml-2">
+                          <li>Park on a flat surface, put the car in park (or gear if it's manual), and set the parking brake.</li>
+                          <li>Crack the lug nuts loose before lifting the car.</li>
+                          <li>Jack it up and rest it securely on jack stands.</li>
+                          <li>Once it's stable, pull the wheel off.</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <h5 class="text-sm font-medium text-neutral-300 mb-1">Step 2: Remove the Caliper and Bracket</h5>
+                        <ul class="list-disc list-inside space-y-1 text-neutral-500 ml-2">
+                          <li>Use your socket wrench to take out the caliper bolts.</li>
+                          <li>Lift the caliper off the rotor and hang it out of the way using a bungee cord or wire — don't let it dangle by the brake hose.</li>
+                          <li>Remove the bigger bolts that hold the caliper bracket to the hub and set it aside.</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <h5 class="text-sm font-medium text-neutral-300 mb-1">Step 3: Remove the Old Rotor</h5>
+                        <ul class="list-disc list-inside space-y-1 text-neutral-500 ml-2">
+                          <li>If the rotor slides off easily, great. If not, give it a few taps from the back with a rubber mallet.</li>
+                          <li>Some rotors have a small retaining screw — remove that first if your car has one.</li>
+                          <li>Spray the hub with brake cleaner and wipe away any rust or gunk. The cleaner the hub, the better your new rotor will sit.</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <h5 class="text-sm font-medium text-neutral-300 mb-1">Step 4: Install the New Rotor</h5>
+                        <ul class="list-disc list-inside space-y-1 text-neutral-500 ml-2">
+                          <li>Spray the new rotor with brake cleaner to remove the protective oil coating.</li>
+                          <li>Wipe it down completely, then slide it onto the hub.</li>
+                          <li>Add a tiny bit of anti-seize around the center hub if you want — it'll make future jobs easier.</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <h5 class="text-sm font-medium text-neutral-300 mb-1">Step 5: Prep the Caliper and Pads</h5>
+                        <ul class="list-disc list-inside space-y-1 text-neutral-500 ml-2">
+                          <li>Use a C-clamp or a brake tool to push the caliper piston back in slowly and evenly.</li>
+                          <li>Pull the slide pins out and coat them lightly with brake grease.</li>
+                          <li>Slide the new pads into the caliper bracket, making sure they're seated evenly and facing the rotor correctly.</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <h5 class="text-sm font-medium text-neutral-300 mb-1">Step 6: Reassemble Everything</h5>
+                        <ul class="list-disc list-inside space-y-1 text-neutral-500 ml-2">
+                          <li>Bolt the caliper bracket back onto the hub and snug it up with your torque wrench.</li>
+                          <li>Slide the caliper back over the new pads and reinstall the bolts.</li>
+                          <li>Torque everything to the manufacturer's specs and check that the pads sit flush.</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <h5 class="text-sm font-medium text-neutral-300 mb-1">Step 7: Reinstall the Wheel</h5>
+                        <ul class="list-disc list-inside space-y-1 text-neutral-500 ml-2">
+                          <li>Put the wheel back on and hand-tighten the lug nuts.</li>
+                          <li>Lower the car slowly and tighten the lugs with a torque wrench in a star pattern.</li>
+                        </ul>
+                      </div>
+                      <div>
+                        <h5 class="text-sm font-medium text-neutral-300 mb-1">Step 8: Final Checks</h5>
+                        <ul class="list-disc list-inside space-y-1 text-neutral-500 ml-2">
+                          <li>Pump the brake pedal until it feels firm — this seats the pads properly.</li>
+                          <li>Check your brake fluid and top it off if it's low.</li>
+                          <li>Take a slow test drive around the block, braking gently to make sure everything feels right.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Conclusion -->
+                  <div>
+                    <h4 class="text-base font-medium text-neutral-200 mb-2">Conclusion</h4>
+                    <p class="mb-2">
+                      That's it — you just did your own brake job. Not bad, right? You saved yourself a good chunk of money and got hands-on with one of the most important parts of your car.
+                    </p>
+                    <p class="mb-2">
+                      After about 50–100 miles, check the lug nuts again and make sure everything's still tight. If you hear squeaking or grinding, don't panic — recheck your work and make sure everything's seated correctly.
+                    </p>
+                    <p>
+                      Doing your own brakes gives you real confidence as a car owner. With a little patience and the right tools, you'll never have to pay shop rates for this basic maintenance again.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex gap-2 flex-wrap mt-6">
+                  <span class="text-[10px] uppercase tracking-wider px-2 py-1 border text-neutral-500 border-white/10">
+                    Automotive
+                  </span>
+                  <span class="text-[10px] uppercase tracking-wider px-2 py-1 border text-neutral-500 border-white/10">
+                    Workshop Guide
+                  </span>
+                  <span class="text-[10px] uppercase tracking-wider px-2 py-1 border text-neutral-500 border-white/10">
+                    DIY Maintenance
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2 - Resume, Cover Letter, & Mini Interview -->
+            <div class="group border border-white/10 hover:border-white/20 transition-all duration-300 bg-black/20 hover:bg-white/[0.02] overflow-hidden">
+              <div class="p-8 md:p-10">
+                <div class="flex items-start justify-between mb-6">
+                  <div class="flex items-center gap-4">
+                    <div class="p-3 border rounded-sm border-white/10 bg-black">
+                      <i data-lucide="briefcase" class="w-6 h-6 text-green-400" style="stroke-width: 1.5;"></i>
+                    </div>
+                    <div>
+                      <h3 class="text-xl md:text-2xl font-medium tracking-tight text-neutral-100 mb-1">
+                        Resume, Cover Letter, &amp; Mini Interview
+                      </h3>
+                      <p class="text-sm text-neutral-500">
+                        Professional career materials
+                      </p>
+                    </div>
+                  </div>
+                  <i data-lucide="arrow-up-right" class="w-5 h-5 text-neutral-600 group-hover:text-neutral-300 transition-colors opacity-0 group-hover:opacity-100" style="stroke-width: 1.5;"></i>
+                </div>
+                <p class="text-sm text-neutral-400 leading-relaxed mb-6">
+                  A complete professional package including a detailed resume
+                  highlighting technical skills and experience, a tailored
+                  cover letter demonstrating communication abilities, and a
+                  mini interview showcase presenting problem-solving approach
+                  and personality.
+                </p>
+
+                <!-- Embedded Files -->
+                <div class="space-y-6 mb-6">
+                  <!-- Resume PDF -->
+                  <div>
+                    <h4 class="text-sm font-medium text-neutral-200 mb-3 flex items-center gap-2">
+                      <i data-lucide="file-text" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+                      Resume
+                    </h4>
+                    <div class="border border-white/10 rounded-sm overflow-hidden bg-black/20">
+                      <iframe 
+                        src="annotated-Abdullah_Sohail_Resume.pdf" 
+                        class="w-full h-[600px] md:h-[700px]"
+                        title="Abdullah Sohail Resume"
+                        style="border: none;">
+                      </iframe>
+                    </div>
+                    <a href="annotated-Abdullah_Sohail_Resume.pdf" target="_blank" class="text-xs text-neutral-500 hover:text-neutral-300 mt-2 inline-flex items-center gap-1 transition-colors">
+                      <i data-lucide="external-link" class="w-3 h-3" style="stroke-width: 1.5;"></i>
+                      Open in new tab
+                    </a>
+                  </div>
+
+                  <!-- Cover Letter PDF -->
+                  <div>
+                    <h4 class="text-sm font-medium text-neutral-200 mb-3 flex items-center gap-2">
+                      <i data-lucide="mail" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+                      Cover Letter
+                    </h4>
+                    <div class="border border-white/10 rounded-sm overflow-hidden bg-black/20">
+                      <iframe 
+                        src="annotated-Abdullah_Sohail_Letter_1.PDF.pdf" 
+                        class="w-full h-[600px] md:h-[700px]"
+                        title="Abdullah Sohail Cover Letter"
+                        style="border: none;">
+                      </iframe>
+                    </div>
+                    <a href="annotated-Abdullah_Sohail_Letter_1.PDF.pdf" target="_blank" class="text-xs text-neutral-500 hover:text-neutral-300 mt-2 inline-flex items-center gap-1 transition-colors">
+                      <i data-lucide="external-link" class="w-3 h-3" style="stroke-width: 1.5;"></i>
+                      Open in new tab
+                    </a>
+                  </div>
+
+                  <!-- Mini Interview Video -->
+                  <div>
+                    <h4 class="text-sm font-medium text-neutral-200 mb-3 flex items-center gap-2">
+                      <i data-lucide="video" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+                      Mini Interview
+                    </h4>
+                    <div class="border border-white/10 rounded-sm overflow-hidden bg-black/20">
+                      <video 
+                        controls 
+                        class="w-full"
+                        poster=""
+                        preload="metadata">
+                        <source src="WIN_20251130_22_59_17_Pro.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                      </video>
+                    </div>
+                    <a href="WIN_20251130_22_59_17_Pro.mp4" target="_blank" class="text-xs text-neutral-500 hover:text-neutral-300 mt-2 inline-flex items-center gap-1 transition-colors">
+                      <i data-lucide="external-link" class="w-3 h-3" style="stroke-width: 1.5;"></i>
+                      Download video
+                    </a>
+                  </div>
+                </div>
+
+                <div class="flex gap-2 flex-wrap">
+                  <span class="text-[10px] uppercase tracking-wider px-2 py-1 border text-neutral-500 border-white/10">
+                    Resume
+                  </span>
+                  <span class="text-[10px] uppercase tracking-wider px-2 py-1 border text-neutral-500 border-white/10">
+                    Cover Letter
+                  </span>
+                  <span class="text-[10px] uppercase tracking-wider px-2 py-1 border text-neutral-500 border-white/10">
+                    Interview
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3 - Proposal -->
+            <div class="group border border-white/10 hover:border-white/20 transition-all duration-300 bg-black/20 hover:bg-white/[0.02] overflow-hidden">
+              <div class="p-8 md:p-10">
+                <div class="flex items-start justify-between mb-6">
+                  <div class="flex items-center gap-4">
+                    <div class="p-3 border rounded-sm border-white/10 bg-black">
+                      <i data-lucide="file-check" class="w-6 h-6 text-purple-400" style="stroke-width: 1.5;"></i>
+                    </div>
+                    <div>
+                      <h3 class="text-xl md:text-2xl font-medium tracking-tight text-neutral-100 mb-1">
+                        Proposal
+                      </h3>
+                      <p class="text-sm text-neutral-500">
+                        Project proposal and planning
+                      </p>
+                    </div>
+                  </div>
+                  <i data-lucide="arrow-up-right" class="w-5 h-5 text-neutral-600 group-hover:text-neutral-300 transition-colors opacity-0 group-hover:opacity-100" style="stroke-width: 1.5;"></i>
+                </div>
+                <p class="text-sm text-neutral-400 leading-relaxed mb-6">
+                  A comprehensive project proposal outlining objectives,
+                  technical approach, timeline, and deliverables. Includes
+                  strategic planning, resource allocation, and success metrics
+                  for effective project execution.
+                </p>
+
+                <!-- Embedded Proposal PDF -->
+                <div class="mb-6">
+                  <h4 class="text-sm font-medium text-neutral-200 mb-3 flex items-center gap-2">
+                    <i data-lucide="file-check" class="w-4 h-4" style="stroke-width: 1.5;"></i>
+                    Project Proposal
+                  </h4>
+                  <div class="border border-white/10 rounded-sm overflow-hidden bg-black/20">
+                    <iframe 
+                      src="proposal.pdf" 
+                      class="w-full h-[600px] md:h-[700px]"
+                      title="Project Proposal"
+                      style="border: none;">
+                    </iframe>
+                  </div>
+                  <a href="proposal.pdf" target="_blank" class="text-xs text-neutral-500 hover:text-neutral-300 mt-2 inline-flex items-center gap-1 transition-colors">
+                    <i data-lucide="external-link" class="w-3 h-3" style="stroke-width: 1.5;"></i>
+                    Open in new tab
+                  </a>
+                </div>
+
+                <div class="flex gap-2 flex-wrap">
+                  <span class="text-[10px] uppercase tracking-wider px-2 py-1 border text-neutral-500 border-white/10">
+                    Planning
+                  </span>
+                  <span class="text-[10px] uppercase tracking-wider px-2 py-1 border text-neutral-500 border-white/10">
+                    Strategy
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="border-t relative overflow-hidden border-white/10" id="contact">
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]"></div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 divide-y md:divide-y-0 md:divide-x relative z-10 divide-white/10">
+          <!-- Contact CTA -->
+          <div class="col-span-1 md:col-span-9 p-8 md:p-16 flex flex-col justify-center items-start">
+            <h2 class="text-3xl md:text-4xl tracking-tighter mb-4 text-neutral-100 font-semibold">
+              Let's build something great 🚀
+            </h2>
+            <p class="text-lg text-neutral-500 font-light mb-8">
+              Have a project in mind? Reach out at
+              <a href="mailto:abdullah.msohail@gmail.com" class="underline underline-offset-4 transition-all text-neutral-300 hover:text-white decoration-white/20">
+                abdullah.msohail@gmail.com
+              </a>
+              and let's discuss how we can work together.
+            </p>
+            <a href="mailto:abdullah.msohail@gmail.com" class="px-6 py-3 border text-xs font-medium uppercase tracking-widest transition-all duration-300 border-neutral-700 bg-neutral-900/50 text-neutral-100 hover:bg-neutral-100 hover:text-black hover:border-neutral-100">
+              abdullah.msohail@gmail.com
+            </a>
+          </div>
+
+          <!-- Info -->
+          <div class="col-span-1 md:col-span-3 p-8 md:p-16 flex flex-col justify-end bg-black/30">
+            <div class="mt-auto font-mono text-[10px] space-y-2 text-neutral-600">
+              <div class="flex items-center gap-2">
+                <i data-lucide="globe" class="w-3 h-3" style="stroke-width: 1.5;"></i>
+                <span>WORLDWIDE</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <i data-lucide="clock" class="w-3 h-3" style="stroke-width: 1.5;"></i>
+                <span>REMOTE WORK</span>
+              </div>
+              <div class="pt-8 text-neutral-700">© 2024 ABDULLAH SOHAIL</div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      lucide.createIcons();
+    </script>
+  
+</body></html>
+
